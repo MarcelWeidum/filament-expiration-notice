@@ -20,21 +20,21 @@
     ],
     "require": {
         "php": "^8.1",
-        "filament/filament": "^3.0|^4.0|^5.0",
-        "spatie/laravel-package-tools": "^1.15.0"
+        "filament/filament": "^3.3.60|^4.17.4|^5.12.4",
+        "spatie/laravel-package-tools": "^1.93.3"
     },
     "require-dev": {
-        "laravel/pint": "^1.22",
-        "nunomaduro/collision": "^7.9",
-        "nunomaduro/larastan": "^2.0.1",
-        "orchestra/testbench": "^8.0",
-        "pestphp/pest": "^2.1",
-        "pestphp/pest-plugin-arch": "^2.0",
-        "pestphp/pest-plugin-laravel": "^2.0",
-        "phpstan/extension-installer": "^1.1",
-        "phpstan/phpstan-deprecation-rules": "^1.0",
-        "phpstan/phpstan-phpunit": "^1.0",
-        "spatie/laravel-ray": "^1.26"
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.32.3",
+        "nunomaduro/collision": "^8.9.6",
+        "orchestra/testbench": "^11.3.1",
+        "pestphp/pest": "^5.3.7",
+        "pestphp/pest-plugin-arch": "^5.0",
+        "pestphp/pest-plugin-laravel": "^5.0.1",
+        "phpstan/extension-installer": "^1.4.4",
+        "phpstan/phpstan-deprecation-rules": "^2.0.7",
+        "phpstan/phpstan-phpunit": "^2.1.8",
+        "spatie/laravel-ray": "^1.43.9"
     },
     "autoload": {
         "psr-4": {
