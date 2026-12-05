@@ -39,6 +39,17 @@ php artisan vendor:publish --tag="filament-expiration-notice-translations"
 
 Please see [CONTRIBUTING](.github/CONTRIBUTING.md) for details.
 
+Development requires PHP 8.4.1 or later and Node.js 18 or later. Install dependencies and run the checks with:
+
+```bash
+composer install
+npm ci
+npm run build
+vendor/bin/pest --no-coverage
+composer analyse
+vendor/bin/pint --test
+```
+
 ## Security Vulnerabilities
 
 Please review [our security policy](../../security/policy) on how to report security vulnerabilities.
