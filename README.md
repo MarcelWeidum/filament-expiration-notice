@@ -45,7 +45,6 @@ Development requires PHP 8.4.1 or later and Node.js 18 or later. Install depende
 composer install
 npm ci
 npm run build
-vendor/bin/pest --no-coverage
 composer analyse
 vendor/bin/pint --test
 ```
